@@ -1,0 +1,43 @@
+{
+  "name": "clipboardtype",
+  "version": "1.0.0",
+  "description": "macOS app that types clipboard content with Option+Click for remote desktop support",
+  "main": "src/main.js",
+  "scripts": {
+  "postinstall": "swiftc -O -o bin/KeySender bin/KeySender.swift || true",
+    "start": "electron src/main.js",
+    "dev": "electron src/main.js --dev",
+    "build": "electron-builder",
+    "dist": "electron-builder --publish=never"
+  },
+  "keywords": [
+    "clipboard",
+    "automation",
+    "remote-desktop",
+    "keystroke-simulation",
+    "macos"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^25.0.0",
+    "electron-builder": "^24.0.0"
+  },
+  "dependencies": {
+  },
+  "build": {
+    "appId": "com.clipboardtype.app",
+    "productName": "ClipboardType",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "src/**/*",
+      "node_modules/**/*"
+    ],
+    "mac": {
+      "category": "public.app-category.utilities",
+      "target": "dmg"
+    }
+  }
+}

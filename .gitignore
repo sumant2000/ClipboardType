@@ -1,0 +1,28 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# Build artifacts
+dist/
+out/
+*.dmg
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Electron
+*.asar
+
+# Logs
+logs/
+*.log
+*.log.*
+
+# Misc
+bin/KeySender.dSYM/
